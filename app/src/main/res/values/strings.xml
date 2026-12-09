@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Таймер закрытия приложений</string>
+    <string name="minutes_hint">Минут до закрытия</string>
+    <string name="countdown_idle">--:--</string>
+    <string name="app_row">%1$s\n%2$s</string>
+    <string name="start">Старт</string>
+    <string name="stop">Стоп</string>
+    <string name="idle_hint">Таймер не запущен</string>
+    <string name="running_hint">Закрою фоновые приложения, когда время выйдет</string>
+    <string name="bad_minutes">Введите число минут от 1 до 720</string>
+    <string name="no_a11y_warning">Служба доступности выключена: будут закрыты только фоновые процессы (это слабее). Включите её в блоке «Разрешения».</string>
+    <string name="perm_title">Разрешения</string>
+    <string name="perm_a11y">Служба доступности (обязательно)</string>
+    <string name="perm_usage">Доступ к статистике использования</string>
+    <string name="perm_notif">Уведомления</string>
+    <string name="perm_battery">Без ограничений батареи</string>
+    <string name="status_on">✓ включено</string>
+    <string name="status_off">✗ выключено</string>
+    <string name="open">Открыть</string>
+    <string name="exclusions">Исключения…</string>
+    <string name="exclusions_title">Исключения</string>
+    <string name="exclusions_hint">Отмеченные приложения таймер не закрывает (например, будильник, мессенджер, навигатор).</string>
+    <string name="a11y_description">Нужна, чтобы по окончании таймера открыть «О приложении» у каждого фонового приложения и нажать «Остановить». Служба ничего не читает и не отправляет.</string>
+
+    <string name="channel_timer">Таймер</string>
+    <string name="channel_result">Результат закрытия</string>
+    <string name="notif_timer_title">Таймер закрытия приложений</string>
+    <string name="notif_timer_text">Осталось до закрытия фоновых приложений</string>
+    <string name="notif_progress_title">Закрываю %1$d приложений…</string>
+    <string name="notif_progress_text">Готово: %1$d из %2$d. Не трогайте экран.</string>
+    <string name="notif_result_title">Приложения закрыты</string>
+    <string name="notif_result_text">Остановлено: %1$d, пропущено: %2$d, не удалось: %3$d (из %4$d)</string>
+    <string name="notif_result_nothing">Нечего закрывать: фоновых приложений не найдено</string>
+    <string name="notif_result_locked">Экран был заблокирован — завершил только фоновые процессы (%1$d). Разблокируйте телефон и нажмите «Закрыть полностью».</string>
+    <string name="notif_result_no_a11y">Служба доступности выключена — завершил только фоновые процессы (%1$d). Включите службу и повторите.</string>
+    <string name="notif_action_stop">Стоп</string>
+    <string name="notif_action_full">Закрыть полностью</string>
+</resources>
